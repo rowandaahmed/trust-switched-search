@@ -44,11 +44,6 @@ are already in `results/`, so the last three commands can be run without repeati
 
 `results/runs_d3ts.csv` holds the 810 D3TS runs, on the same tasks and starts as `runs.csv`.
 
-## Use of AI
-
-The code was written, and the experiments and statistical analysis were run, with generative AI
-(Claude, Anthropic). The author reviewed the content and takes full responsibility for it.
-
 ## License
 
 MIT, see `LICENSE`. The network data are not included and keep the terms of their own repositories.
