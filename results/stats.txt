@@ -1,0 +1,198 @@
+== recall Friedman chi2=231.4 p=4.4e-44
+                   ES     FR   PTBR     RU  deezer_gendered  facebook    git  lastfm_asia   MEAN
+A*              0.962  0.882  0.860  0.916            0.702     0.922  0.880        0.710  0.854
+BFS             0.264  0.120  0.336  0.186            0.436     0.250  0.135        0.086  0.227
+Best-First      0.954  0.880  0.868  0.930            0.758     0.950  0.909        0.726  0.872
+D3TS            0.987  0.902  0.940  0.968            0.724     0.917  0.908        0.460  0.851
+DFS             0.281  0.148  0.356  0.291            0.439     0.250  0.196        0.097  0.257
+HDBMS           0.226  0.112  0.229  0.265            0.410     0.196  0.123        0.061  0.203
+MOD             0.468  0.171  0.597  0.433            0.404     0.250  0.037        0.090  0.306
+RW              0.343  0.138  0.393  0.334            0.430     0.250  0.163        0.094  0.268
+RW-p            0.759  0.629  0.713  0.682            0.502     0.699  0.610        0.468  0.633
+TSS             0.986  0.878  0.875  0.942            0.746     0.949  0.905        0.714  0.875
+TSS-QL          0.986  0.881  0.869  0.919            0.743     0.940  0.900        0.694  0.867
+TSS-bandit      0.988  0.880  0.892  0.945            0.741     0.942  0.895        0.707  0.874
+TSS-coh         0.987  0.878  0.871  0.944            0.749     0.945  0.903        0.718  0.874
+TSS-fixed       0.859  0.873  0.705  0.747            0.698     0.880  0.848        0.688  0.787
+eps-Best-First  0.974  0.878  0.822  0.851            0.734     0.904  0.854        0.708  0.841
+  main vs BFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=24/0 of 27 diff=[0.648 0.535 0.74 ]
+  main vs DFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=25/0 of 27 diff=[0.617 0.51  0.7  ]
+  main vs RW              p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=24/0 of 27 diff=[0.606 0.503 0.697]
+  main vs RW-p            p=3.0e-08 holm=1.5e-07 net_p=0.008 rbc=+0.99 W/L=21/0 of 27 diff=[0.242 0.211 0.268]
+  main vs MOD             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=26/0 of 27 diff=[0.568 0.434 0.705]
+  main vs A*              p=1.4e-02 holm=2.8e-02 net_p=0.016 rbc=+0.53 W/L=7/0 of 27 diff=[0.021 0.007 0.033]
+  main vs Best-First      p=4.0e-01 holm=4.0e-01 net_p=0.945 rbc=-0.19 W/L=0/0 of 27 diff=[ 0.003 -0.009  0.016]
+  main vs eps-Best-First  p=8.2e-03 holm=2.5e-02 net_p=0.008 rbc=+0.57 W/L=7/0 of 27 diff=[0.034 0.012 0.057]
+  main vs D3TS            p=5.5e-05 holm=2.2e-04 net_p=0.945 rbc=+0.82 W/L=6/3 of 27 diff=[ 0.024 -0.026  0.098]
+  main vs HDBMS           p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=25/0 of 27 diff=[0.672 0.561 0.755]
+  abl vs Best-First      p=4.0e-01 holm=8.0e-01 net_p=0.945 rbc=-0.19 W/L=0/0 of 27 diff=[ 0.003 -0.009  0.016]
+  abl vs TSS-fixed       p=1.1e-04 holm=5.5e-04 net_p=0.008 rbc=+0.79 W/L=11/0 of 27 diff=[0.087 0.045 0.134]
+  abl vs TSS-coh         p=1.8e-01 holm=7.1e-01 net_p=0.844 rbc=+0.30 W/L=0/0 of 27 diff=[ 0.    -0.008  0.007]
+  abl vs TSS-bandit      p=5.1e-01 holm=8.0e-01 net_p=0.641 rbc=+0.15 W/L=1/0 of 27 diff=[ 0.001 -0.009  0.01 ]
+  abl vs TSS-QL          p=2.0e-01 holm=7.1e-01 net_p=0.023 rbc=+0.29 W/L=3/0 of 27 diff=[ 0.008 -0.     0.018]
+== auc Friedman chi2=234.3 p=1.1e-44
+                   ES     FR   PTBR     RU  deezer_gendered  facebook    git  lastfm_asia   MEAN
+A*              0.844  0.791  0.765  0.858            0.691     0.908  0.863        0.514  0.779
+BFS             0.257  0.094  0.366  0.208            0.434     0.250  0.142        0.070  0.228
+Best-First      0.847  0.801  0.775  0.871            0.747     0.942  0.901        0.533  0.802
+D3TS            0.947  0.838  0.895  0.945            0.700     0.894  0.898        0.368  0.811
+DFS             0.268  0.127  0.396  0.322            0.448     0.250  0.183        0.075  0.259
+HDBMS           0.230  0.088  0.272  0.297            0.412     0.201  0.121        0.054  0.209
+MOD             0.440  0.127  0.664  0.480            0.385     0.250  0.027        0.070  0.305
+RW              0.321  0.102  0.414  0.362            0.428     0.250  0.158        0.072  0.263
+RW-p            0.677  0.472  0.680  0.682            0.489     0.657  0.581        0.291  0.566
+TSS             0.909  0.777  0.780  0.893            0.731     0.942  0.901        0.530  0.808
+TSS-QL          0.899  0.746  0.800  0.885            0.736     0.932  0.898        0.525  0.803
+TSS-bandit      0.917  0.777  0.804  0.904            0.739     0.933  0.890        0.527  0.811
+TSS-coh         0.914  0.772  0.770  0.897            0.741     0.937  0.897        0.521  0.806
+TSS-fixed       0.724  0.702  0.650  0.726            0.689     0.875  0.846        0.505  0.715
+eps-Best-First  0.838  0.770  0.745  0.805            0.725     0.894  0.845        0.516  0.767
+  main vs BFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=24/0 of 27 diff=[0.58  0.468 0.69 ]
+  main vs DFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=25/0 of 27 diff=[0.549 0.443 0.654]
+  main vs RW              p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=24/0 of 27 diff=[0.545 0.436 0.651]
+  main vs RW-p            p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=20/0 of 27 diff=[0.242 0.189 0.284]
+  main vs MOD             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=26/0 of 27 diff=[0.503 0.343 0.659]
+  main vs A*              p=3.0e-03 holm=5.9e-03 net_p=0.016 rbc=+0.63 W/L=6/0 of 27 diff=[0.029 0.009 0.047]
+  main vs Best-First      p=9.0e-01 holm=9.0e-01 net_p=0.742 rbc=-0.03 W/L=0/0 of 27 diff=[ 0.006 -0.011  0.028]
+  main vs eps-Best-First  p=1.9e-03 holm=5.6e-03 net_p=0.008 rbc=+0.66 W/L=7/0 of 27 diff=[0.041 0.02  0.063]
+  main vs D3TS            p=2.4e-04 holm=9.5e-04 net_p=0.742 rbc=+0.76 W/L=6/4 of 27 diff=[-0.003 -0.057  0.055]
+  main vs HDBMS           p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=24/0 of 27 diff=[0.599 0.49  0.701]
+  abl vs Best-First      p=9.0e-01 holm=1.0e+00 net_p=0.742 rbc=-0.03 W/L=0/0 of 27 diff=[ 0.006 -0.011  0.028]
+  abl vs TSS-fixed       p=6.3e-05 holm=3.2e-04 net_p=0.008 rbc=+0.81 W/L=10/0 of 27 diff=[0.093 0.055 0.135]
+  abl vs TSS-coh         p=2.4e-01 holm=9.5e-01 net_p=0.461 rbc=+0.26 W/L=0/0 of 27 diff=[ 0.002 -0.007  0.011]
+  abl vs TSS-bandit      p=9.9e-01 holm=1.0e+00 net_p=0.641 rbc=+0.01 W/L=0/0 of 27 diff=[-0.003 -0.016  0.006]
+  abl vs TSS-QL          p=5.6e-01 holm=1.0e+00 net_p=0.312 rbc=+0.13 W/L=1/0 of 27 diff=[ 0.005 -0.008  0.018]
+== mpr Friedman chi2=178.9 p=3.9e-33
+                   ES     FR   PTBR     RU  deezer_gendered  facebook    git  lastfm_asia   MEAN
+A*              0.403  0.833  0.302  0.394            0.356     0.012  0.188        0.330  0.352
+BFS             0.217  0.626  0.271  0.340            0.045     0.010  0.044        0.123  0.210
+Best-First      0.492  0.855  0.311  0.458            0.736     0.031  0.445        0.361  0.461
+D3TS            0.535  0.682  0.289  0.479            0.570     0.016  0.369        0.177  0.390
+DFS             0.054  0.014  0.021  0.017            0.000     0.002  0.001        0.023  0.017
+HDBMS           0.177  0.514  0.133  0.118            0.047     0.010  0.043        0.103  0.143
+MOD             0.428  0.579  0.331  0.367            0.045     0.014  0.041        0.099  0.238
+RW              0.065  0.121  0.035  0.095            0.013     0.021  0.080        0.070  0.062
+RW-p            0.692  0.707  0.466  0.694            0.093     0.061  0.508        0.100  0.415
+TSS             0.445  0.764  0.328  0.399            0.676     0.024  0.418        0.284  0.417
+TSS-QL          0.318  0.477  0.230  0.260            0.598     0.032  0.227        0.222  0.296
+TSS-bandit      0.410  0.725  0.297  0.426            0.576     0.040  0.526        0.320  0.415
+TSS-coh         0.439  0.771  0.300  0.400            0.740     0.028  0.448        0.346  0.434
+TSS-fixed       0.422  0.769  0.302  0.425            0.637     0.039  0.491        0.320  0.426
+eps-Best-First  0.472  0.790  0.300  0.446            0.714     0.034  0.387        0.344  0.436
+  main vs BFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=6/0 of 27 diff=[0.208 0.086 0.356]
+  main vs DFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=14/0 of 27 diff=[0.401 0.246 0.556]
+  main vs RW              p=3.7e-07 holm=2.2e-06 net_p=0.008 rbc=+0.96 W/L=10/0 of 27 diff=[0.355 0.208 0.503]
+  main vs RW-p            p=2.3e-02 holm=4.6e-02 net_p=0.742 rbc=+0.50 W/L=6/2 of 27 diff=[ 0.002 -0.168  0.208]
+  main vs MOD             p=4.5e-08 holm=3.1e-07 net_p=0.016 rbc=+0.99 W/L=7/0 of 27 diff=[0.179 0.045 0.344]
+  main vs A*              p=3.6e-01 holm=3.6e-01 net_p=0.383 rbc=-0.21 W/L=2/0 of 27 diff=[ 0.065 -0.021  0.162]
+  main vs Best-First      p=1.3e-05 holm=6.7e-05 net_p=0.023 rbc=-0.87 W/L=0/0 of 27 diff=[-0.044 -0.077 -0.01 ]
+  main vs eps-Best-First  p=1.5e-03 holm=4.6e-03 net_p=0.250 rbc=-0.67 W/L=0/0 of 27 diff=[-0.019 -0.05   0.013]
+  main vs D3TS            p=9.2e-04 holm=3.7e-03 net_p=0.312 rbc=+0.70 W/L=1/0 of 27 diff=[ 0.028 -0.036  0.089]
+  main vs HDBMS           p=3.0e-08 holm=2.4e-07 net_p=0.008 rbc=+0.99 W/L=7/0 of 27 diff=[0.274 0.156 0.403]
+  abl vs Best-First      p=1.3e-05 holm=6.7e-05 net_p=0.023 rbc=-0.87 W/L=0/0 of 27 diff=[-0.044 -0.077 -0.01 ]
+  abl vs TSS-fixed       p=5.2e-02 holm=9.8e-02 net_p=0.641 rbc=-0.43 W/L=0/0 of 27 diff=[-0.009 -0.042  0.024]
+  abl vs TSS-coh         p=3.8e-04 holm=1.5e-03 net_p=0.195 rbc=-0.74 W/L=0/0 of 27 diff=[-0.017 -0.045  0.01 ]
+  abl vs TSS-bandit      p=4.9e-02 holm=9.8e-02 net_p=0.844 rbc=-0.43 W/L=0/0 of 27 diff=[ 0.002 -0.051  0.054]
+  abl vs TSS-QL          p=3.8e-04 holm=1.5e-03 net_p=0.016 rbc=+0.74 W/L=1/0 of 27 diff=[0.122 0.058 0.195]
+== mpr_strict Friedman chi2=57.6 p=1.0e-08
+                   ES     FR   PTBR     RU  deezer_gendered  facebook    git  lastfm_asia   MEAN
+A*              0.228  0.412  0.155  0.253            0.313     0.001  0.028        0.004  0.174
+BFS             0.072  0.150  0.128  0.134            0.032     0.001  0.004        0.003  0.066
+Best-First      0.327  0.492  0.184  0.314            0.712     0.001  0.096        0.004  0.266
+D3TS            0.294  0.185  0.140  0.324            0.543     0.001  0.089        0.004  0.197
+DFS             0.042  0.002  0.003  0.011            0.000     0.000  0.000        0.001  0.007
+HDBMS           0.077  0.008  0.052  0.069            0.036     0.002  0.001        0.001  0.031
+MOD             0.216  0.103  0.168  0.201            0.035     0.002  0.002        0.003  0.091
+RW              0.042  0.052  0.018  0.059            0.011     0.006  0.041        0.004  0.029
+RW-p            0.633  0.626  0.407  0.642            0.087     0.006  0.359        0.004  0.346
+TSS             0.286  0.392  0.174  0.254            0.647     0.001  0.102        0.004  0.232
+TSS-QL          0.195  0.202  0.127  0.159            0.571     0.001  0.079        0.004  0.167
+TSS-bandit      0.259  0.357  0.180  0.272            0.546     0.002  0.120        0.004  0.217
+TSS-coh         0.278  0.367  0.164  0.255            0.713     0.001  0.104        0.004  0.236
+TSS-fixed       0.267  0.393  0.184  0.264            0.607     0.001  0.111        0.003  0.229
+eps-Best-First  0.316  0.423  0.176  0.312            0.687     0.001  0.081        0.004  0.250
+  main vs BFS             p=8.8e-02 holm=3.9e-01 net_p=0.016 rbc=+0.23 W/L=3/0 of 27 diff=
+  main vs DFS             p=1.1e-03 holm=1.1e-02 net_p=0.008 rbc=+0.74 W/L=6/0 of 27 diff=
+  main vs RW              p=3.0e-02 holm=2.4e-01 net_p=0.023 rbc=+0.46 W/L=5/0 of 27 diff=
+  main vs RW-p            p=6.4e-02 holm=3.9e-01 net_p=0.195 rbc=-0.42 W/L=1/3 of 27 diff=
+  main vs MOD             p=3.4e-02 holm=2.4e-01 net_p=0.023 rbc=+0.45 W/L=3/0 of 27 diff=
+  main vs A*              p=7.0e-02 holm=3.9e-01 net_p=0.055 rbc=+0.42 W/L=1/0 of 27 diff=
+  main vs Best-First      p=2.6e-01 holm=5.1e-01 net_p=0.055 rbc=-0.12 W/L=0/0 of 27 diff=
+  main vs eps-Best-First  p=1.3e-01 holm=4.0e-01 net_p=0.055 rbc=-0.33 W/L=0/0 of 27 diff=
+  main vs D3TS            p=3.5e-01 holm=5.1e-01 net_p=0.250 rbc=+0.21 W/L=1/0 of 27 diff=
+  main vs HDBMS           p=2.6e-03 holm=2.4e-02 net_p=0.016 rbc=+0.63 W/L=4/0 of 27 diff=
+  abl vs Best-First      p=2.6e-01 holm=1.0e+00 net_p=0.055 rbc=-0.12 W/L=0/0 of 27 diff=
+  abl vs TSS-fixed       p=9.6e-01 holm=1.0e+00 net_p=1.000 rbc=-0.06 W/L=0/0 of 27 diff=
+  abl vs TSS-coh         p=5.3e-01 holm=1.0e+00 net_p=0.844 rbc=+0.09 W/L=0/0 of 27 diff=
+  abl vs TSS-bandit      p=9.2e-01 holm=1.0e+00 net_p=0.742 rbc=-0.07 W/L=0/0 of 27 diff=
+  abl vs TSS-QL          p=6.3e-02 holm=3.1e-01 net_p=0.039 rbc=+0.31 W/L=1/0 of 27 diff=
+== meaningful Friedman chi2=213.9 p=2.0e-40
+                   ES     FR   PTBR     RU  deezer_gendered  facebook    git  lastfm_asia   MEAN
+A*              0.395  0.735  0.272  0.364            0.261     0.011  0.167        0.278  0.310
+BFS             0.056  0.072  0.090  0.053            0.020     0.004  0.010        0.032  0.042
+Best-First      0.482  0.752  0.281  0.430            0.558     0.030  0.405        0.304  0.405
+D3TS            0.528  0.615  0.275  0.464            0.416     0.015  0.335        0.139  0.349
+DFS             0.015  0.002  0.008  0.005            0.000     0.000  0.000        0.003  0.004
+HDBMS           0.034  0.055  0.026  0.026            0.020     0.006  0.011        0.017  0.024
+MOD             0.203  0.099  0.199  0.159            0.019     0.003  0.002        0.033  0.090
+RW              0.023  0.018  0.014  0.031            0.006     0.009  0.014        0.010  0.015
+RW-p            0.525  0.445  0.332  0.474            0.048     0.045  0.310        0.069  0.281
+TSS             0.439  0.671  0.291  0.377            0.504     0.023  0.380        0.239  0.366
+TSS-QL          0.314  0.420  0.199  0.240            0.446     0.030  0.205        0.185  0.255
+TSS-bandit      0.406  0.638  0.266  0.403            0.428     0.037  0.472        0.268  0.365
+TSS-coh         0.433  0.676  0.265  0.378            0.554     0.026  0.406        0.292  0.379
+TSS-fixed       0.363  0.672  0.216  0.319            0.447     0.034  0.417        0.268  0.342
+eps-Best-First  0.464  0.693  0.249  0.382            0.524     0.030  0.332        0.290  0.371
+  main vs BFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=14/0 of 27 diff=
+  main vs DFS             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=14/0 of 27 diff=
+  main vs RW              p=4.5e-08 holm=2.7e-07 net_p=0.008 rbc=+0.99 W/L=13/0 of 27 diff=
+  main vs RW-p            p=4.3e-04 holm=1.7e-03 net_p=0.461 rbc=+0.74 W/L=6/0 of 27 diff=
+  main vs MOD             p=1.5e-08 holm=1.5e-07 net_p=0.008 rbc=+1.00 W/L=13/0 of 27 diff=
+  main vs A*              p=4.1e-01 holm=4.1e-01 net_p=0.312 rbc=-0.19 W/L=2/0 of 27 diff=
+  main vs Best-First      p=4.1e-05 holm=2.0e-04 net_p=0.023 rbc=-0.83 W/L=0/0 of 27 diff=
+  main vs eps-Best-First  p=2.5e-03 holm=4.9e-03 net_p=0.547 rbc=-0.65 W/L=0/0 of 27 diff=
+  main vs D3TS            p=1.1e-03 holm=3.4e-03 net_p=0.461 rbc=+0.69 W/L=1/0 of 27 diff=
+  main vs HDBMS           p=3.0e-08 holm=2.1e-07 net_p=0.008 rbc=+0.99 W/L=15/0 of 27 diff=
+  abl vs Best-First      p=4.1e-05 holm=2.0e-04 net_p=0.023 rbc=-0.83 W/L=0/0 of 27 diff=
+  abl vs TSS-fixed       p=3.9e-01 holm=3.9e-01 net_p=0.312 rbc=-0.20 W/L=0/0 of 27 diff=
+  abl vs TSS-coh         p=1.3e-03 holm=3.8e-03 net_p=0.312 rbc=-0.68 W/L=0/0 of 27 diff=
+  abl vs TSS-bandit      p=9.1e-02 holm=1.8e-01 net_p=0.844 rbc=-0.38 W/L=0/0 of 27 diff=
+  abl vs TSS-QL          p=6.0e-04 holm=2.4e-03 net_p=0.016 rbc=+0.72 W/L=1/0 of 27 diff=
+== first Friedman chi2=148.8 p=6.6e-27
+                   ES      FR   PTBR     RU  deezer_gendered  facebook     git  lastfm_asia    MEAN
+A*              3.300  10.867  1.567  2.200            1.933    25.367   9.933      232.302  35.934
+BFS             3.400  10.133  1.633  2.300            2.433    50.992  12.033      310.914  49.230
+Best-First      3.300  10.867  1.567  2.200            1.933    25.208   9.933      229.980  35.624
+D3TS            3.633   9.533  1.800  2.200            2.167    76.100  14.100      366.333  59.483
+DFS             2.367   5.000  1.467  2.233            1.533    17.075   9.267      252.822  36.470
+HDBMS           3.400  10.133  1.633  2.300            2.433    50.992  12.033      310.914  49.230
+MOD             2.600   7.200  1.433  2.833            2.033   154.250  38.033      471.190  84.947
+RW              2.367  12.233  1.200  1.733            1.567    44.133   9.400      294.951  45.948
+RW-p            1.900  11.767  1.567  1.900            1.700    31.117   8.167      266.131  40.531
+TSS             2.367  10.033  1.433  2.033            1.400    22.117   9.933      218.722  33.505
+TSS-QL          2.400  14.400  1.200  1.900            1.833    20.083  12.000      224.394  34.776
+TSS-bandit      2.967  13.167  1.533  1.967            1.367    23.150   9.067      219.796  34.127
+TSS-coh         2.267  12.767  1.500  2.067            2.067    26.783  10.233      229.702  35.923
+TSS-fixed       2.800  12.467  1.767  2.500            1.900    22.467  11.767      223.867  34.942
+eps-Best-First  2.900  11.133  1.600  2.100            1.967    25.275  11.467      223.520  34.995
+  main vs BFS             p=5.6e-06 holm=5.0e-05 net_p=0.008 rbc=+1.00 W/L=0/0 of 27 diff=
+  main vs DFS             p=2.7e-01 holm=5.4e-01 net_p=0.938 rbc=+0.25 W/L=1/0 of 27 diff=
+  main vs RW              p=4.6e-05 holm=2.7e-04 net_p=0.469 rbc=+0.90 W/L=0/0 of 27 diff=
+  main vs RW-p            p=1.2e-04 holm=5.8e-04 net_p=0.398 rbc=+0.85 W/L=0/0 of 27 diff=
+  main vs MOD             p=1.3e-05 holm=9.3e-05 net_p=0.109 rbc=+0.97 W/L=16/0 of 27 diff=
+  main vs A*              p=6.6e-02 holm=2.6e-01 net_p=0.016 rbc=+0.41 W/L=0/0 of 27 diff=
+  main vs Best-First      p=1.1e-01 holm=3.4e-01 net_p=0.016 rbc=+0.36 W/L=0/0 of 27 diff=
+  main vs eps-Best-First  p=3.9e-01 holm=5.4e-01 net_p=0.008 rbc=+0.20 W/L=0/0 of 27 diff=
+  main vs D3TS            p=7.5e-08 holm=7.5e-07 net_p=0.039 rbc=+0.98 W/L=3/0 of 27 diff=
+  main vs HDBMS           p=5.6e-06 holm=5.0e-05 net_p=0.008 rbc=+1.00 W/L=0/0 of 27 diff=
+  abl vs Best-First      p=1.1e-01 holm=3.4e-01 net_p=0.016 rbc=+0.36 W/L=0/0 of 27 diff=
+  abl vs TSS-fixed       p=7.3e-02 holm=2.9e-01 net_p=0.008 rbc=+0.40 W/L=0/0 of 27 diff=
+  abl vs TSS-coh         p=1.7e-03 holm=8.4e-03 net_p=0.039 rbc=+0.67 W/L=0/0 of 27 diff=
+  abl vs TSS-bandit      p=7.5e-01 holm=1.0e+00 net_p=0.195 rbc=+0.07 W/L=0/0 of 27 diff=
+  abl vs TSS-QL          p=7.3e-01 holm=1.0e+00 net_p=0.312 rbc=+0.08 W/L=0/0 of 27 diff=
+fail {'A*': 0.0282, 'BFS': 0.8469, 'Best-First': 0.0272, 'D3TS': 0.0597, 'DFS': 0.875, 'HDBMS': 0.8642, 'MOD': 0.6839, 'RW': 0.8475, 'RW-p': 0.0456, 'TSS': 0.0208, 'TSS-QL': 0.0228, 'TSS-bandit': 0.0211, 'TSS-coh': 0.0189, 'TSS-fixed': 0.0216, 'eps-Best-First': 0.0194}
+q10 {'A*': 0.7761, 'BFS': 0.1424, 'Best-First': 0.8057, 'D3TS': 0.7851, 'DFS': 0.2416, 'HDBMS': 0.1118, 'MOD': 0.2777, 'RW': 0.2364, 'RW-p': 0.5772, 'TSS': 0.8239, 'TSS-QL': 0.8215, 'TSS-bandit': 0.828, 'TSS-coh': 0.8206, 'TSS-fixed': 0.7284, 'eps-Best-First': 0.7823}
+depth_moves {'TSS': {'ES': 0.045, 'FR': 0.112, 'PTBR': 0.045, 'RU': 0.021, 'deezer_gendered': 0.032, 'facebook': 0.017, 'git': 0.02, 'lastfm_asia': 0.257}, 'TSS-bandit': {'ES': 0.049, 'FR': 0.126, 'PTBR': 0.089, 'RU': 0.055, 'deezer_gendered': 0.104, 'facebook': 0.047, 'git': 0.076, 'lastfm_asia': 0.281}, 'TSS-QL': {'ES': 0.088, 'FR': 0.162, 'PTBR': 0.153, 'RU': 0.094, 'deezer_gendered': 0.082, 'facebook': 0.064, 'git': 0.065, 'lastfm_asia': 0.285}}
+plen {'A*': 4.2, 'BFS': 2.7, 'Best-First': 6.2, 'D3TS': 5.8, 'DFS': 499.1, 'HDBMS': 3.8, 'MOD': 3.5, 'RW': 55.5, 'RW-p': 57.7, 'TSS': 6.9, 'TSS-QL': 10.7, 'TSS-bandit': 8.1, 'TSS-coh': 6.4, 'TSS-fixed': 7.2, 'eps-Best-First': 6.1}
+ms {'A*': 0.278, 'BFS': 0.007, 'Best-First': 0.26, 'D3TS': 5.926, 'DFS': 0.025, 'HDBMS': 0.126, 'MOD': 0.078, 'RW': 0.012, 'RW-p': 0.203, 'TSS': 0.282, 'TSS-QL': 0.289, 'TSS-bandit': 0.287, 'TSS-coh': 0.363, 'TSS-fixed': 0.277, 'eps-Best-First': 0.29}
+{'Best-First': (0.054, 0.07), 'TSS': (0.047, 0.068), 'HDBMS': (0.025, 0.058), 'RW-p': (0.039, 0.076)}
