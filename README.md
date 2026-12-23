@@ -48,3 +48,7 @@ are already in `results/`, so the last three commands can be run without repeati
 
 The code was written, and the experiments and statistical analysis were run, with generative AI
 (Claude, Anthropic). The author reviewed the content and takes full responsibility for it.
+
+## License
+
+MIT, see `LICENSE`. The network data are not included and keep the terms of their own repositories.
